@@ -377,9 +377,11 @@ const filteredArticles = useMemo(
 () =>
 articles.filter(a =>
 (category === "Zote" || a.category === category) &&
-"${a.title} ${a.summary} ${a.category}"
+
+`${a.title} ${a.summary} ${a.category}`
 .toLowerCase()
 .includes(queryText.toLowerCase())
+  
 ),
 [category, queryText]
 );
@@ -387,9 +389,11 @@ articles.filter(a =>
 const filteredClinics = useMemo(
 () =>
 sampleClinics.filter(c =>
-"${c.name} ${c.area} ${c.region} ${c.services.join(" ")}"
+
+`${c.name} ${c.area} ${c.region} ${c.services.join(" ")}`
 .toLowerCase()
 .includes(queryText.toLowerCase())
+  
 ),
 [queryText]
 );
@@ -805,8 +809,15 @@ return (
       </>
     )}
 
+    
+
     {tab === "dashboard" && (
-      <PatientDashboard user={user} lang={lang} onNotice={flash} onLogin
+  <PatientDashboard
+    user={user}
+    lang={lang}
+    onNotice={flash}
+    onLogin={() => setAuthOpen(true)}
+  />
 )}
 
 {tab === "professionals" && (
