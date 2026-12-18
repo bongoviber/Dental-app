@@ -1,0 +1,44 @@
+{
+  "name": "tabasamu-dental-care",
+  "private": true,
+  "version": "6.0.0-alpha.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "check:package": "node scripts/check-v1.mjs",
+    "check:v2b": "node scripts/check-v2b.mjs",
+    "check:v2c": "node scripts/check-v2c.mjs",
+    "check:v3a": "node scripts/check-v3a.mjs",
+    "check:v3b": "node scripts/check-v3b.mjs",
+    "check:v3c": "node scripts/check-v3c.mjs",
+    "check:v3part2": "node scripts/check-v3part2.mjs",
+    "check:v4a": "node scripts/check-v4a.mjs",
+    "check:v4b": "node scripts/check-v4b.mjs",
+    "check:v4c": "node scripts/check-v4c.mjs",
+    "check:v4e": "node scripts/check-v4e.mjs",
+    "check:v5a": "node scripts/check-v5a.mjs",
+    "check:v5b": "node scripts/check-v5b.mjs",
+    "check:v5c": "node scripts/check-v5c.mjs",
+    "check:v5d": "node scripts/check-v5d.mjs",
+    "check:v5e": "node scripts/check-v5e.mjs",
+    "check:v5f": "node scripts/check-v5f.mjs",
+    "check:v5g": "node scripts/check-v5g.mjs",
+    "check:v6": "node scripts/check-v6.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "firebase": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}
