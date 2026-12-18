@@ -1,1 +1,24 @@
-a
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const read = (p) => fs.readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
+const fn = read('functions/index.js');
+const gateway = read('src/ai/liveGateway.ts');
+const types = read('src/ai/types.ts');
+const env = read('.env.example');
+const pkg = JSON.parse(read('package.json'));
+const fbpkg = JSON.parse(read('functions/package.json'));
+assert.match(fn, /defineSecret\("GEMINI_API_KEY"\)/);
+assert.match(fn, /defineSecret\("GROQ_API_KEY"\)/);
+assert.match(fn, /gemini-3\.8-flash/);
+assert.match(fn, /openai\/gpt-oss-120b/);
+assert.match(fn, /fetchWithTimeout/);
+assert.match(fn, /isEmergency\(message\)/);
+assert.match(fn, /dentalAiUsage/);
+assert.match(fn, /Do not store prompts|never store prompts/i);
+assert.match(fn, /sourceTopics: \[\]/);
+assert.match(gateway, /VITE_DENTAL_AI_LIVE === "true"/);
+assert.match(types, /sourceTopics: string\[\]/);
+assert.match(env, /VITE_DENTAL_AI_LIVE=false/);
+assert.equal(pkg.scripts['check:v5b'], 'node scripts/check-v5b.mjs');
+assert.equal(fbpkg.engines.node, '20');
+console.log('V5 Part 2 static checks: 14/14 passed');
