@@ -8,7 +8,15 @@ type Application = {
   kind: Kind; organisationName: string; contactName: string; email: string; phone: string;
   region: string; district: string; address: string; services: string; website: string;
   professionalName: string; qualification: string; registrationBody: string; registrationNumber: string;
-  yearsExperience: string; languages: string; bio: string; profileUrl: string;
+  
+
+
+yearsExperience: string;
+experience?: string;
+languages: string;
+bio: string;
+profileUrl: string;
+
 };
 const blank: Application = {
   kind: "clinic", organisationName: "", contactName: "", email: "", phone: "", region: "", district: "", address: "", services: "", website: "",
