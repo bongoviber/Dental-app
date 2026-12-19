@@ -87,6 +87,6 @@ export function createDemoAnswer(
     provider: "Local demonstration guide",
     answer: sw
       ? "Asante kwa swali lako. Kwa sasa nina maktaba ndogo ya mada za elimu ya afya ya kinywa, na sijapata mada inayolingana na swali hili. Unaweza kuuliza kuhusu maumivu ya jino, afya ya fizi, kupiga mswaki, meno kuhisi baridi/moto, vidonda vya mdomoni, harufu ya kinywa au afya ya meno ya watoto. Kwa tatizo binafsi, daktari wa meno ndiye anayepaswa kufanya tathmini."
-      : "Thank you for your question. This starter has a small oral-health education library and I could not find a matching topic. You can ask about tooth pain, gum health, brushing, tooth sensitivity, mouth sores, bad breath or children's dental health. For a personal concern, a dentist should assess you.",
+      : "Thank you for your question This starter has a small oral-health education library and I could not find a matching topic. You can ask about tooth pain, gum health, brushing, tooth sensitivity, mouth sores, bad breath or children's dental health. For a personal concern, a dentist should assess you.",
   };
 }
