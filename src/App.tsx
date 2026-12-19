@@ -31,7 +31,7 @@ import DentalAIStudio from "./DentalAIStudio";
 import ProfessionalIntelligence from "./ProfessionalIntelligence";
 import ClinicManagement from "./ClinicManagement";
 import ClinicTeam from "./ClinicTeam";
-import ClinicAnalytics from "./ClinicAnalytics";
+import ClinicAnalytics from "./ClinicAnalysis";
 import DentalMarketplace from "./DentalMarketplace";
 import DentalAcademy from "./DentalAcademy";
 import Payments from "./Payments";
