@@ -733,3 +733,20 @@ export default function ClinicAnalysis({
                       <tr key={entry.id}>
                         <td>{entry.entryDate}</td>
             
+
+                        <td>{entry.type === "income" ? (sw ? "Mapato" : "Income") : (sw ? "Matumizi" : "Expense")}</td>
+                        <td>{entry.category}</td>
+                        <td>{money(entry.amount)}</td>
+                        <td>{entry.description || "—"}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </article>
+        </>
+      )}
+    </section>
+  );
+}
