@@ -48,7 +48,7 @@ type Tab =
 | "booking" | "care" | "professionals"
 | "dental-ai" | "professional-intelligence"
 | "clinic-management" | "clinic-team"
-| "clinic-analytics" | "marketplace"
+| "clinic-analysis" | "marketplace"
 | "academy" | "payments" | "maps"
 | "communications" | "performance";
 
